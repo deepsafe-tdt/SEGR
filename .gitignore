@@ -1,0 +1,23 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Datasets (not included in this repository)
+data_raw/
+datasets/
+
+# Generated experiment artifacts
+*.npz
+*.pkl
+*.csv
+*.png
+*.txt
+
+# Keep dependency file
+!requirements.txt
